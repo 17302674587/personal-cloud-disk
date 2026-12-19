@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>私人云盘</title>
+<style>
+  :root{
+    --bg:#faf7f2; --card:#ffffff; --ink:#3b3733; --muted:#8b8378; --line:#ece5db;
+    --accent:#e07a5f; --accent-soft:#fbeae3;
+    --shadow:0 6px 24px rgba(90,70,50,.08); --radius:18px;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;font-size:15px}
+  .center{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px}
+  .card{width:100%;max-width:440px;padding:44px 36px;text-align:center;background:var(--card);
+    border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+  .logo{width:76px;height:76px;margin:0 auto 20px;border-radius:24px;background:var(--accent-soft);
+    color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:40px}
+  h1{margin:0 0 12px;font-size:22px;letter-spacing:.5px}
+  p{margin:0;color:var(--muted);line-height:1.8;font-size:14px}
+  .tag{display:inline-block;margin-top:22px;padding:8px 18px;border-radius:20px;
+    background:var(--accent-soft);color:var(--accent);font-size:13px}
+</style>
+</head>
+<body>
+<div class="center">
+  <div class="card">
+    <div class="logo">☁</div>
+    <h1>私人云盘</h1>
+    <p>这是一个私人云盘，仅通过专用 APP 管理。<br>网页端不提供登录或管理入口。</p>
+    <span class="tag">请使用私人云盘 APP 访问</span>
+  </div>
+</div>
+</body>
+</html>
